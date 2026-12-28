@@ -1,4 +1,4 @@
-[README-38.md](https://github.com/user-attachments/files/36923506/README-38.md)
+
 # Fit in … Spanisch – Selbstlernlehrgang zum DELE (A1 bis C1)
 
 Interaktive Lernportale zum fünfbändigen Selbstlernlehrgang Spanisch von **Ulrich Schmalz, StD**.
